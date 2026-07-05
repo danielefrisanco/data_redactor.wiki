@@ -43,6 +43,7 @@ text to an LLM. **→ [RubyLLM Integration](RubyLLM-Integration)**
 | Why decisions were made (research narrative) | [DONE.md][done] · [research log][log] |
 | Open work | [TODO.md][todo] |
 | Public method signatures, params, return values | [YARD docs on GitHub Pages][pages] |
+| Install the gem | [rubygems.org/gems/data_redactor][gem] |
 
 This wiki links back to those rather than restating them — if a number or a
 signature here ever disagrees with the source, the source wins.
@@ -54,3 +55,4 @@ signature here ever disagrees with the source, the source wins.
 [todo]: https://github.com/danielefrisanco/data_redactor/blob/main/TODO.md
 [log]: https://github.com/danielefrisanco/data_redactor/blob/main/docs/research_log.md
 [pages]: https://danielefrisanco.github.io/data_redactor/
+[gem]: https://rubygems.org/gems/data_redactor

@@ -15,5 +15,6 @@
 
 **Elsewhere**
 - [README](https://github.com/danielefrisanco/data_redactor#readme)
+- [RubyGems](https://rubygems.org/gems/data_redactor)
 - [API docs](https://danielefrisanco.github.io/data_redactor/)
 - [CHANGELOG](https://github.com/danielefrisanco/data_redactor/blob/main/CHANGELOG.md)
