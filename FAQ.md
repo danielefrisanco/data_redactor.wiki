@@ -25,8 +25,8 @@ Full detail: README [Thread safety][ts] · [C Engine Internals](C-Engine-Interna
 
 - **Base64 attachments** (inline PDFs, images, audio) and **URL-referenced
   files** — the sensitive bytes are encoded or remote, so the patterns can't see
-  them. This applies everywhere, including
-  [transparent RubyLLM mode](RubyLLM-Integration#caveats-by-design).
+  them. This applies everywhere, including the
+  [RubyLLM integration](RubyLLM-Integration#caveats-by-design).
 - **AWS Secret Key (40-char base64)** is a broad match and can false-positive
   inside base64-encoded blobs (embedded images, binary). It's kept because
   missing a real secret is worse than an occasional over-redaction.
@@ -68,9 +68,11 @@ place via `String#replace` *because Rails' filter contract requires it*.)
 
 ## How do I redact everything I send to an LLM?
 
-Use the [⭐ RubyLLM Integration](RubyLLM-Integration) — per-call, or transparent
-`install!` mode that scrubs every request automatically. For the Anthropic/OpenAI
-SDKs directly, see [Integration Guides](Integration-Guides#claude--openai-sdk-payloads).
+Use the [⭐ RubyLLM Integration](RubyLLM-Integration): wrap each prompt in
+`DataRedactor.redact`, which works on every released `ruby_llm`. Scrubbing every
+request automatically needs `ruby_llm` 2.0 and is not available yet. For the
+Anthropic/OpenAI SDKs directly, see
+[Integration Guides](Integration-Guides#claude--openai-sdk-payloads).
 
 ## Where's the API reference / changelog / research?
 

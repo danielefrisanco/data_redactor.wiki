@@ -14,14 +14,15 @@ on [GitHub Pages][pages] — this wiki does not duplicate it.
 
 If you use [RubyLLM][rubyllm], `data_redactor` scrubs secrets and PII out of
 **every prompt, system instruction, and tool result** before it leaves your
-process — either per-call, or transparently across every request with one line
-at boot. This is the integration to reach for first when you're sending free
-text to an LLM. **→ [RubyLLM Integration](RubyLLM-Integration)**
+process. Wrap each prompt in `DataRedactor.redact` — that works on every released
+`ruby_llm`. Redacting *every* request automatically needs `ruby_llm` 2.0, which
+is not out yet. This is the integration to reach for first when you're sending
+free text to an LLM. **→ [RubyLLM Integration](RubyLLM-Integration)**
 
 ## Pages
 
-- **[RubyLLM Integration](RubyLLM-Integration)** ⭐ — per-call redaction and
-  `install!` transparent mode for RubyLLM, with caveats.
+- **[RubyLLM Integration](RubyLLM-Integration)** ⭐ — per-call redaction, plus
+  whole-request redaction once `ruby_llm` 2.0 ships.
 - **[Pattern Catalogue](Pattern-Catalogue)** — all 89 patterns, grouped by tag
   and country, with examples and boundary-protection notes.
 - **[C Engine Internals](C-Engine-Internals)** — NFA → bytecode → lazy DFA, the

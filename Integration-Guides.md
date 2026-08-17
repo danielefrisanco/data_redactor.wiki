@@ -7,7 +7,8 @@ to `DataRedactor.redact`.
 
 > **Using RubyLLM?** It has its own page — see
 > **[⭐ RubyLLM Integration](RubyLLM-Integration)**. It's the recommended path for
-> scrubbing anything headed to an LLM, with a transparent `install!` mode.
+> scrubbing anything headed to an LLM. Per-call redaction works everywhere;
+> whole-request redaction needs the unreleased `ruby_llm` 2.0.
 
 Each adapter also has a runnable script under [`examples/`][ex].
 
