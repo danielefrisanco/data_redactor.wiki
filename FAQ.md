@@ -70,7 +70,8 @@ place via `String#replace` *because Rails' filter contract requires it*.)
 
 Use the [⭐ RubyLLM Integration](RubyLLM-Integration): wrap each prompt in
 `DataRedactor.redact`, which works on every released `ruby_llm`. Scrubbing every
-request automatically needs `ruby_llm` 2.0 and is not available yet. For the
+request automatically — system prompt, history and tool results included —
+needs `ruby_llm` 2.0+. For the
 Anthropic/OpenAI SDKs directly, see
 [Integration Guides](Integration-Guides#claude--openai-sdk-payloads).
 
